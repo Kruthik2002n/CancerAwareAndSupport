@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cancer Awareness & Support</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="header">
+    <div class="container nav-container">
+      <div class="logo">Cancer Awareness &amp; Support</div>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#support">Support</a>
+        <a href="#quotes">Quotes</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero / Landing Section -->
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <h1>Early Detection. Better Protection.</h1>
+          <p>
+            Join us in spreading cancer awareness and supporting patients and families
+            with timely information, compassion, and care.
+          </p>
+          <div class="hero-buttons">
+            <a href="#about" class="btn primary-btn">Learn More</a>
+            <a href="#contact" class="btn secondary-btn">Get Support</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <!-- Use any awareness-related image here -->
+          <img src="assets/images/banner.jpg" alt="Cancer awareness banner">
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">Why Cancer Awareness Matters</h2>
+        <p class="section-intro">
+          Cancer affects millions of people around the world every year.
+          Awareness helps individuals understand risk factors, recognize
+          early warning signs, and seek timely medical care.
+        </p>
+
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Early Detection</h3>
+            <p>
+              Regular screenings and self-checks can help detect cancer at an
+              early stage, when treatment is often more effective and less invasive.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Education &amp; Myths</h3>
+            <p>
+              Awareness campaigns combat misinformation, helping people make
+              informed decisions about their lifestyle, screenings, and treatment options.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Support &amp; Hope</h3>
+            <p>
+              Understanding cancer also means learning how to support patients,
+              survivors, and caregivers through their journey with empathy and hope.
+            </p>
+          </article>
+        </div>
+
+        <div class="myths-facts">
+          <h3>Common Myths &amp; Facts</h3>
+          <ul>
+            <li>
+              <strong>Myth:</strong> Cancer is always fatal.<br>
+              <strong>Fact:</strong> Many cancers are treatable, especially when detected early.
+            </li>
+            <li>
+              <strong>Myth:</strong> Only older people get cancer.<br>
+              <strong>Fact:</strong> Cancer can affect people of any age, including children.
+            </li>
+            <li>
+              <strong>Myth:</strong> Cancer is contagious.<br>
+              <strong>Fact:</strong> Cancer cannot be spread from person to person.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support Section -->
+     <section id="support" class ="section
+     section-alt">
+         <div class="cards-grid">
+  <article class="card">
+    <img src="assets/images/donate.jpg" alt="Donate to support cancer patients" class="support-img">
+    <h3>Donate</h3>
+    <p>Help fund treatment, research, and support programs that make a real impact.</p>
+  </article>
+  <article class="card">
+    <img src="assets/images/volunteer.jpg" alt="Volunteer to help cancer patients" class="support-img">
+    <h3>Volunteer</h3>
+    <p>Offer time, empathy, and skills to support awareness events and patients.</p>
+  </article>
+
+  <article class="card">
+    <img src="assets/images/awareness.jpg" alt="Spread cancer awareness" class="support-img">
+    <h3>Spread the Word</h3>
+    <p>Share reliable information and help more people detect symptoms early.</p>
+  </article>
+</div>
+</section>
+
+    <!-- Quotes Section (Bonus) -->
+    <section id="quotes" class="section">
+      <div class="container quotes-container">
+        <h2 class="section-title">Real-Time Inspiration</h2>
+        <p class="section-intro">
+          Read an uplifting quote to share strength and hope with those affected by cancer.
+        </p>
+
+        <div class="quote-card">
+          <p id="quote-text" class="quote-text">
+            Loading quote...
+          </p>
+          <p id="quote-author" class="quote-author"></p>
+          <button id="new-quote-btn" class="btn primary-btn">
+            New Quote
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-container">
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-intro">
+          Have questions, need support, or want to collaborate? Send us a message
+          and we’ll get back to you as soon as we can.
+        </p>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Name<span class="required">*</span></label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required>
+            <small class="error-message" id="nameError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email<span class="required">*</span></label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            <small class="error-message" id="emailError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message<span class="required">*</span></label>
+            <textarea id="message" name="message" rows="5" placeholder="How can we help you?" required></textarea>
+            <small class="error-message" id="messageError"></small>
+          </div>
+
+          <button type="submit" class="btn primary-btn">Send Message</button>
+          <p id="formStatus" class="form-status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2025 Jarurat Care – Cancer Awareness &amp; Support</p>
+      <div class="footer-links">
+        <a href="#home">Back to top</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JS -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
